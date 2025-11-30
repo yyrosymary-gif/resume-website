@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Resume Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Y Rojy Mary</h1>
+        <p>Student | Web Developer | Python Learner</p>
+    </header>
+
+    <section class="about">
+        <h2>About Me</h2>
+        <p>
+            I am currently studying BTech at Lovely Professional University (2025–2029).  
+            I love coding, creating web pages and learning new technologies.
+        </p>
+    </section>
+
+    <section class="education">
+        <h2>Education</h2>
+        <ul>
+            <li>10th – St. Peter’s Model School, Hyderabad</li>
+            <li>12th – Masters Junior College, Yousufguda, Hyderabad</li>
+            <li>B.Tech – Lovely Professional University (1st Year)</li>
+        </ul>
+    </section>
+
+    <section class="skills">
+        <h2>Skills</h2>
+        <div class="skills-box">
+            <span>HTML</span>
+            <span
